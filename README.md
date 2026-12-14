@@ -1,5 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
+export const metadata = {
+  title: "Victoria Oki | Developer Blog",
+  description: "Articles on web development, React, CSS and Git.",
+};
 ## Getting Started
 
 First, run the development server:
